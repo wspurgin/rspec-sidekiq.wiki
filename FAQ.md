@@ -4,8 +4,7 @@
 This is *not* a feature of `rspec-sidekiq` but of Sidekiq. See https://github.com/mperham/sidekiq/wiki/Testing for more information.
 
 ### How do I disable the "WARNING! Sidekiq will \*NOT\* process jobs in this environment" message?
-Add this following configuration to your `spec_helper.rb` file
-
+Add the following configuration to your `spec_helper.rb` file...
 ```ruby
 RSpec::Sidekiq.configure do |config|
   config.warn_when_jobs_not_processed_by_sidekiq = false
