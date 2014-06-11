@@ -42,4 +42,4 @@ expect(Job).to have(2).jobs
 expect(Job).to have(2).enqueued.jobs
 
 # RSpec 3.x
-expect(Job.jobs).to eq(2)
+expect(Job.jobs.size).to eq(2)
