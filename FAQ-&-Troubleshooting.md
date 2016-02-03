@@ -19,6 +19,7 @@ See [Sidekiq stops processing jobs when using rspec-sidekiq](#sidekiq-stops-proc
 
 #### How do I disable it?
 Add the following configuration to your `spec_helper.rb` file...
+(In case you have rspec 3 or higher you should add it to `rails_helper.rb` instead)
 ```ruby
 RSpec::Sidekiq.configure do |config|
   config.warn_when_jobs_not_processed_by_sidekiq = false
