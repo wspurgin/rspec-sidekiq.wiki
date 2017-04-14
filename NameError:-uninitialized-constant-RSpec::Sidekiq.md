@@ -11,12 +11,12 @@ gems:
 
 Gemfile  : 
 
- group :test do 
-  gem 'rails-controller-testing','1.0.1'
-  gem 'factory_girl_rails','4.8.0'
-  gem "rspec-rails",'~> 3.5.1'  # rspec-rails will install gems it depended 
-  gem 'rspec-sidekiq'
- end
+ group :test do    
+  gem 'rails-controller-testing','1.0.1'   
+  gem 'factory_girl_rails','4.8.0'   
+  gem "rspec-rails",'~> 3.5.1'    
+  gem 'rspec-sidekiq'     
+ end    
 
 broadcast_worker_spec.rb :
 
