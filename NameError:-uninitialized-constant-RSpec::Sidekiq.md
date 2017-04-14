@@ -18,15 +18,15 @@ Gemfile  :
   gem 'rspec-sidekiq'     
  end    
 
-broadcast_worker_spec.rb :
+broadcast_worker_spec.rb :    
 
-   require 'rails_helper'
-   describe BroadcastWorker do
-        #nothing 
-   end
+   require 'rails_helper'   
+   describe BroadcastWorker do   
+        #nothing        
+   end   
 
-rspec test:
-bundle exec rspec spec/workers/broadcast_worker_spec.rb  
+rspec test:   
+bundle exec rspec spec/workers/broadcast_worker_spec.rb      
 
 > NameError: uninitialized constant RSpec::Sidekiq
 >   /home/zhaoxwei/.rvm/gems/ruby-2.3.1@finance/gems/rspec-core-3.5.4/lib/rspec/core.rb:179:in `block in const_missing'
