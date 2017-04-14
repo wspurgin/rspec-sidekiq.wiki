@@ -2,28 +2,28 @@ gems:
 
  gem list |grep rspec   
 
- `rspec-core (3.5.4)`
- `rspec-expectations (3.5.0)`
- `rspec-mocks (3.5.0)`
- `rspec-rails (3.5.2)`
- `rspec-sidekiq (3.0.1)`
- `rspec-support (3.5.0)`
+ rspec-core (3.5.4)
+ rspec-expectations (3.5.0)
+ rspec-mocks (3.5.0)
+ rspec-rails (3.5.2)
+ rspec-sidekiq (3.0.1)
+ rspec-support (3.5.0)
 
 Gemfile  : 
 
- `group :test do `
-  `gem 'rails-controller-testing','1.0.1'`
-  `gem 'factory_girl_rails','4.8.0'`
-  `gem "rspec-rails",'~> 3.5.1'  # rspec-rails will install gems it depended `
-  `gem 'rspec-sidekiq'`
- `end`
+ group :test do 
+  gem 'rails-controller-testing','1.0.1'
+  gem 'factory_girl_rails','4.8.0'
+  gem "rspec-rails",'~> 3.5.1'  # rspec-rails will install gems it depended 
+  gem 'rspec-sidekiq'
+ end
 
 broadcast_worker_spec.rb :
 
-   `require 'rails_helper'`
-   `describe BroadcastWorker do`
-        `#nothing `
-   `end`
+   require 'rails_helper'
+   describe BroadcastWorker do
+        #nothing 
+   end
 
 rspec test:
 bundle exec rspec spec/workers/broadcast_worker_spec.rb  
