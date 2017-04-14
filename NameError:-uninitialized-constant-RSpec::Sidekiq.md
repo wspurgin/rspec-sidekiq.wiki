@@ -2,12 +2,12 @@ gems:
 
  gem list |grep rspec   
 
- rspec-core (3.5.4)
- rspec-expectations (3.5.0)
- rspec-mocks (3.5.0)
- rspec-rails (3.5.2)
- rspec-sidekiq (3.0.1)
- rspec-support (3.5.0)
+ rspec-core (3.5.4)  
+ rspec-expectations (3.5.0)  
+ rspec-mocks (3.5.0)  
+ rspec-rails (3.5.2)  
+ rspec-sidekiq (3.0.1)  
+ rspec-support (3.5.0) 
 
 Gemfile  : 
 
