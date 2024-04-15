@@ -1,0 +1,44 @@
+## What's changing:
+
+The choice has been made to treat `have_enqueued_sidekiq_job` **without arguments** as more permissive so that we're more inline with the general patterns of other builtins (e.g., `raise_error`) and other similar libraries (like `rspec-rails`). The default will be to use `any_args` if you do not provide expected arguments.
+
+```ruby
+# Versions >= 3.x
+
+have_enqueued_sidekiq_job == have_enqueued_sidekiq_job(any_args)
+```
+
+## Silence warnings
+
+If you were relying on the previous behavior, you'll want to provide `no_args` to the matcher. Doing so will drop the warning for the given usage.
+
+```ruby
+# if you need to maintain legacy behavior
+expect(AwesomeJob).to have_enqueued_sidekiq_job(no_args)
+```
+
+After reviewing you tests to ensure you're comfortable with the upcoming new behavior, you can silence the warnings entirely with:
+
+```ruby
+RSpec::Sidekiq.configure do |config|
+  config.silence_warning(:have_enqueued_sidekiq_job_default)
+end
+```
+
+## Context
+
+In the first two major versions of this gem, the behavior of using `have_enqueued_sidekiq_job` without any arguments was equivalent to explicitly expecting *no arguments* were expected when enqueuing the given Sidekiq job.
+
+```ruby
+# Versions <= 2.x
+
+have_enqueued_sidekiq_job == have_enqueued_sidekiq_job(no_args)
+```
+
+In an effort to be more inline with the general patterns of other builtins (e.g., `raise_error`) and other similar libraries (like `rspec-rails`), the default going forward will be to use `any_args`.
+
+```ruby
+# Versions >= 3.x
+
+have_enqueued_sidekiq_job == have_enqueued_sidekiq_job(any_args)
+```
