@@ -17,7 +17,7 @@ If you were relying on the previous behavior, you'll want to provide `no_args` t
 expect(AwesomeJob).to have_enqueued_sidekiq_job(no_args)
 ```
 
-After reviewing you tests to ensure you're comfortable with the upcoming new behavior, you can silence the warnings entirely with:
+After reviewing you tests to ensure you're comfortable with the upcoming new behavior, you can silence any remaining warnings entirely with:
 
 ```ruby
 RSpec::Sidekiq.configure do |config|
@@ -27,7 +27,7 @@ end
 
 ## Context
 
-In the first two major versions of this gem, the behavior of using `have_enqueued_sidekiq_job` without any arguments was equivalent to explicitly expecting *no arguments* were expected when enqueuing the given Sidekiq job.
+In the first few major versions of this gem, the behavior of using `have_enqueued_sidekiq_job` without any arguments was equivalent to explicitly expecting *no arguments* were expected when enqueuing the given Sidekiq job.
 
 ```ruby
 # Versions <= 4.x
