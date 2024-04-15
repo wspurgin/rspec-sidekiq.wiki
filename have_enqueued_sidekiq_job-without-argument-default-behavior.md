@@ -3,7 +3,7 @@
 The choice has been made to treat `have_enqueued_sidekiq_job` **without arguments** as more permissive so that we're more inline with the general patterns of other builtins (e.g., `raise_error`) and other similar libraries (like `rspec-rails`). The default will be to use `any_args` if you do not provide expected arguments.
 
 ```ruby
-# Versions >= 3.x
+# Versions >= 5.x
 
 have_enqueued_sidekiq_job == have_enqueued_sidekiq_job(any_args)
 ```
@@ -30,7 +30,7 @@ end
 In the first two major versions of this gem, the behavior of using `have_enqueued_sidekiq_job` without any arguments was equivalent to explicitly expecting *no arguments* were expected when enqueuing the given Sidekiq job.
 
 ```ruby
-# Versions <= 2.x
+# Versions <= 4.x
 
 have_enqueued_sidekiq_job == have_enqueued_sidekiq_job(no_args)
 ```
@@ -38,7 +38,7 @@ have_enqueued_sidekiq_job == have_enqueued_sidekiq_job(no_args)
 In an effort to be more inline with the general patterns of other builtins (e.g., `raise_error`) and other similar libraries (like `rspec-rails`), the default going forward will be to use `any_args`.
 
 ```ruby
-# Versions >= 3.x
+# Versions >= 5.x
 
 have_enqueued_sidekiq_job == have_enqueued_sidekiq_job(any_args)
 ```
